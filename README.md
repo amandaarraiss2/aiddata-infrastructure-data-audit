@@ -11,4 +11,3 @@ A Jupyter notebook examining data quality, missing values, duplicates, time cove
 
 The source CSV is not included. To run the notebook, use an authorized copy of the dataset and update `CSV_PATH` in the first code cell to its location.
 
-If publishing the notebook’s embedded summary results is not approved for your MGC work, clear the notebook outputs before uploading.
